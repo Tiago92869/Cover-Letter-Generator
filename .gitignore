@@ -1,0 +1,49 @@
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# ─── Virtual environment ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ─── Build / distribution ─────────────────────────────────────────────────────
+build/
+dist/
+*.egg-info/
+*.egg
+
+# ─── IDE / editor ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ─── Personal storage files ───────────────────────────────────────────────────
+# These files contain your personal data (name, email, background, projects).
+# The example/template versions are tracked in git with placeholder data.
+# Once you fill them with your real information, add them here to avoid
+# accidentally pushing personal data.
+#
+# Uncomment the lines below once you have filled in your real details:
+# app/storage/default_profile.json
+# app/storage/candidate_background.md
+# app/storage/github_projects.json
+# app/storage/prompt_context.json
+
+# ─── Exported PDFs ────────────────────────────────────────────────────────────
+*.pdf
+
+# ─── Environment variables / secrets ──────────────────────────────────────────
+.env
+.env.*
+*.key
+
+# ─── Misc ─────────────────────────────────────────────────────────────────────
+.ignore/
