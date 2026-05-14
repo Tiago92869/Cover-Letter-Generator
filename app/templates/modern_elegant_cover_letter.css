@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    background: #f4f6fa;
+    font-family: 'Segoe UI', Calibri, Arial, sans-serif;
+    color: #222;
+}
+.modern-sheet-wrap {
+    padding: 12px;
+}
+.modern-sheet {
+    width: min(800px, 100%);
+    min-height: 1123px;
+    margin: 0 auto;
+    background: #fff;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+    border-radius: 16px;
+    padding: 54px 68px 74px 79px;
+}
+.modern-content-column {
+    max-width: 620px;
+    margin: 0 auto;
+}
+.modern-header {
+    margin-bottom: 24px;
+}
+.modern-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.modern-name {
+    font-size: 44px;
+    font-weight: 700;
+    color: #1a237e;
+    margin-bottom: 8px;
+}
+.modern-contact-row {
+    font-size: 15px;
+    color: #444;
+    margin-bottom: 0;
+    line-height: 1.3;
+}
+.modern-date {
+    font-size: 15px;
+    color: #666;
+    margin-top: 8px;
+}
+.modern-line {
+    height: 3px;
+    width: 100%;
+    background: #1976d2;
+    margin: 24px 0 18px 0;
+    border-radius: 2px;
+}
+.modern-recipient {
+    font-size: 16px;
+    margin-bottom: 32px;
+    color: #263238;
+}
+.modern-body {
+    font-size: 16.5px;
+    line-height: 1.6;
+}
+.modern-body p {
+    margin-bottom: 20px;
+}
+.modern-closing {
+    margin-top: 32px;
+    font-size: 16.5px;
+    line-height: 1.45;
+}
+.modern-signature {
+    margin-top: 8px;
+    font-weight: 400;
+    color: #1a237e;
+}
+@media print {
+    body {
+        background: #fff;
+    }
+    .modern-sheet-wrap {
+        padding: 0;
+    }
+    .modern-sheet {
+        width: 100%;
+        max-width: 100%;
+        min-height: auto;
+        margin: 0;
+        padding: 18mm 16mm 18mm 18mm;
+        box-shadow: none;
+    }
+    .modern-content-column {
+        max-width: none;
+    }
+}

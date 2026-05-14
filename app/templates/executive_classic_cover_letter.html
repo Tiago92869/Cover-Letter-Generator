@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Executive Classic Cover Letter</title>
+    <link rel="stylesheet" href="executive_classic_cover_letter.css">
+</head>
+<body>
+    <div class="exec-sheet-wrap">
+        <div class="exec-sheet">
+            <main class="exec-content-column">
+                <header class="exec-header">
+                    <h1 class="exec-name">{{ applicant_name }}</h1>
+                    <div class="exec-contact-row">
+                        {% if applicant_email %}<span>{{ applicant_email }}</span>{% endif %}
+                        {% if applicant_phone %}<span> | {{ applicant_phone }}</span>{% endif %}
+                        {% if applicant_location %}<span> | {{ applicant_location }}</span>{% endif %}
+                    </div>
+                    <div class="exec-date">{{ date }}</div>
+                    <div class="exec-line" style="background-color: {{ accent_color }};"></div>
+                </header>
+                <section class="exec-recipient">
+                    {% if recipient_name and company_name %}
+                    <div>Dear {{ recipient_name }} at {{ company_name }},</div>
+                    {% elif recipient_name %}
+                    <div>Dear {{ recipient_name }},</div>
+                    {% else %}
+                    <div>Dear Hiring Manager,</div>
+                    {% endif %}
+                </section>
+                <section class="exec-body">
+                    {% for paragraph in paragraphs %}
+                    <p>{{ paragraph }}</p>
+                    {% endfor %}
+                </section>
+                <footer class="exec-closing">
+                    {% if github_url or linkedin_url %}
+                    <div class="social-links" style="margin-bottom: 8px; font-size: 13px; color: #444;">
+                        {% if github_url %}
+                        <span>GitHub: <a href="{{ github_url }}" style="color: #0078d4; text-decoration: none;">{{ github_url }}</a></span>
+                        {% endif %}
+                        {% if github_url and linkedin_url %}<span style="margin: 0 8px;">|</span>{% endif %}
+                        {% if linkedin_url %}
+                        <span>LinkedIn: <a href="{{ linkedin_url }}" style="color: #0078d4; text-decoration: none;">{{ linkedin_url }}</a></span>
+                        {% endif %}
+                    </div>
+                    {% endif %}
+                    <p>{{ closing }}</p>
+                    {% if signature %}<p class="exec-signature">{{ signature }}</p>{% endif %}
+                </footer>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

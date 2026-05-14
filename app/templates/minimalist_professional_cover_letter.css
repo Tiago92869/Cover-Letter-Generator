@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    background: #f7f7f7;
+    font-family: 'Calibri', Arial, sans-serif;
+    color: #222;
+}
+.min-sheet-wrap {
+    padding: 8px;
+}
+.min-sheet {
+    width: min(780px, 100%);
+    min-height: 1123px;
+    margin: 0 auto;
+    background: #fff;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+    border-radius: 10px;
+    padding: 48px 56px 60px 60px;
+}
+.min-content-column {
+    max-width: 600px;
+    margin: 0 auto;
+}
+.min-header {
+    margin-bottom: 18px;
+}
+.min-name {
+    font-size: 38px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 6px;
+}
+.min-contact-row {
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 0;
+    line-height: 1.3;
+}
+.min-date {
+    font-size: 14px;
+    color: #888;
+    margin-top: 8px;
+}
+.min-line {
+    height: 2px;
+    width: 100%;
+    background: #222;
+    margin: 18px 0 14px 0;
+    border-radius: 1px;
+}
+.min-recipient {
+    font-size: 15px;
+    margin-bottom: 28px;
+    color: #263238;
+}
+.min-body {
+    font-size: 15.5px;
+    line-height: 1.6;
+}
+.min-body p {
+    margin-bottom: 18px;
+}
+.min-closing {
+    margin-top: 28px;
+    font-size: 15.5px;
+    line-height: 1.45;
+}
+.min-signature {
+    margin-top: 8px;
+    font-weight: 400;
+    color: #222;
+}
+@media print {
+    body {
+        background: #fff;
+    }
+    .min-sheet-wrap {
+        padding: 0;
+    }
+    .min-sheet {
+        width: 100%;
+        max-width: 100%;
+        min-height: auto;
+        margin: 0;
+        padding: 18mm 16mm 18mm 18mm;
+        box-shadow: none;
+    }
+    .min-content-column {
+        max-width: none;
+    }
+}

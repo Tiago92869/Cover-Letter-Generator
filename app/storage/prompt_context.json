@@ -1,0 +1,51 @@
+{
+  "candidate_name": "Tiago Martins",
+  "location": "Belgium",
+  "years_of_experience": "nearly four years",
+  "experience_descriptor": "professional software development experience",
+  "key_company": "Amadeus",
+  "leadership_role": "Scrum Master",
+  "major_project": "Master's project",
+  "learning_focus": "Agentic AI",
+  "github_mention": true,
+  "cv_mention": true,
+  "mentions": {
+    "company_experience": "Amadeus",
+    "stakeholder_alignment": "cross-team collaboration",
+    "leadership_exposure": "Scrum Master exposure"
+  },
+  "forbidden_phrases": [
+    "I think I would be a perfect match",
+    "The reason that I'm writing this email",
+    "You will find me to be a good person to be around",
+    "I am writing this email",
+    "Since I was young",
+    "Passionate about technology"
+  ],
+  "emphasis_keywords": {
+    "backend": ["Java", "Spring", "microservices", "enterprise systems", "ownership", "reliability", "maintainability"],
+    "cloud": ["Docker", "cloud deployment", "Google Cloud", "microservices", "CI/CD exposure", "system ownership"],
+    "teamwork": ["Amadeus", "stakeholder alignment", "cross-team collaboration", "Scrum Master exposure"],
+    "autonomy": ["ownership of services", "solo development", "Master's project"]
+  },
+  "must_include": [
+    "{candidate_name} is currently based in {location} or moving to {location}, depending on the user notes.",
+    "{candidate_name} has {years_of_experience} of {experience_descriptor}.",
+    "Mention the CV contains broader details.",
+    "Mention GitHub as evidence of hands-on projects.",
+    "Mention continuous learning and {learning_focus} interest, but keep it concise."
+  ],
+  "important_writing_rules": [
+    "Do not copy the candidate career context word-for-word.",
+    "Use the career context only to extract relevant facts.",
+    "Prioritize the experience that best matches the job description.",
+    "If the job is Java/backend/microservices related, emphasize Java, Spring, microservices, enterprise systems, ownership, reliability, and maintainability.",
+    "If the job is cloud/devops related, emphasize Docker, cloud deployment, Google Cloud, microservices, CI/CD exposure, and system ownership where relevant.",
+    "If the job values teamwork or corporate experience, mention {key_company}, stakeholder alignment, cross-team collaboration, and Scrum Master exposure.",
+    "If the job values autonomy, mention ownership of services, solo development of a complex application, and the {major_project}.",
+    "Mention {location} location naturally.",
+    "Mention that the CV contains broader technical details.",
+    "Mention GitHub as evidence of hands-on projects.",
+    "Mention ongoing learning and interest in {learning_focus} only if it fits naturally."
+  ]
+}

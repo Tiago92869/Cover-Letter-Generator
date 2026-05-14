@@ -1,0 +1,121 @@
+/* Cover Letter Template Styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    color-scheme: light;
+}
+
+html, body {
+    height: 100%;
+    font-family: Calibri, Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+.container {
+    width: calc(100% - 24px);
+    max-width: 980px;
+    margin: 12px auto;
+    padding: 28px;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    line-height: 1.6;
+    color: #000000;
+}
+
+/* Header Section */
+.header {
+    margin-bottom: 20px;
+}
+
+.applicant-name {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #000000;
+}
+
+.accent-line {
+    height: 3px;
+    width: 100%;
+    margin-bottom: 16px;
+    background-color: #000000; /* Default, overridden by inline style */
+}
+
+/* Contact Information */
+.contact-row {
+    font-size: 11px;
+    color: #333333;
+    margin-bottom: 16px;
+    text-align: left;
+}
+
+.contact-row span {
+    display: inline;
+}
+
+/* Date Section */
+.date-section {
+    font-size: 12px;
+    margin-bottom: 20px;
+    color: #000000;
+}
+
+/* Recipient Block */
+.recipient-block {
+    font-size: 12px;
+    margin-bottom: 20px;
+    line-height: 1.4;
+    color: #000000;
+}
+
+.recipient-block div {
+    margin-bottom: 4px;
+}
+
+/* Body Paragraphs */
+.body {
+    margin-bottom: 20px;
+    font-size: 12px;
+}
+
+.body p {
+    margin-bottom: 12px;
+    text-align: justify;
+    color: #000000;
+}
+
+/* Closing Section */
+.closing-section {
+    font-size: 12px;
+    margin-top: 24px;
+}
+
+.closing-section p {
+    margin-bottom: 4px;
+    color: #000000;
+}
+
+.signature {
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/* Print Styles */
+@media print {
+    body {
+        background-color: white;
+    }
+    
+    .container {
+        box-shadow: none;
+        margin: 0;
+        padding: 14mm;
+        max-width: 100%;
+        width: 100%;
+    }
+}

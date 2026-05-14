@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    background: #f2f2f2;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    color: #222;
+}
+.exec-sheet-wrap {
+    padding: 16px;
+}
+.exec-sheet {
+    width: min(820px, 100%);
+    min-height: 1123px;
+    margin: 0 auto;
+    background: #fff;
+    box-shadow: 0 6px 32px rgba(0,0,0,0.12);
+    border-radius: 18px;
+    padding: 60px 80px 80px 80px;
+}
+.exec-content-column {
+    max-width: 640px;
+    margin: 0 auto;
+}
+.exec-header {
+    margin-bottom: 28px;
+}
+.exec-name {
+    font-size: 46px;
+    font-weight: 700;
+    color: #2d2d2d;
+    margin-bottom: 10px;
+    font-family: 'Georgia', 'Times New Roman', serif;
+}
+.exec-contact-row {
+    font-size: 15px;
+    color: #444;
+    margin-bottom: 0;
+    line-height: 1.3;
+}
+.exec-date {
+    font-size: 15px;
+    color: #666;
+    margin-top: 8px;
+}
+.exec-line {
+    height: 3px;
+    width: 100%;
+    background: #2d2d2d;
+    margin: 28px 0 20px 0;
+    border-radius: 2px;
+}
+.exec-recipient {
+    font-size: 17px;
+    margin-bottom: 36px;
+    color: #263238;
+}
+.exec-body {
+    font-size: 17px;
+    line-height: 1.7;
+}
+.exec-body p {
+    margin-bottom: 22px;
+}
+.exec-closing {
+    margin-top: 36px;
+    font-size: 17px;
+    line-height: 1.45;
+}
+.exec-signature {
+    margin-top: 10px;
+    font-weight: 400;
+    color: #2d2d2d;
+    font-family: 'Georgia', 'Times New Roman', serif;
+}
+@media print {
+    body {
+        background: #fff;
+    }
+    .exec-sheet-wrap {
+        padding: 0;
+    }
+    .exec-sheet {
+        width: 100%;
+        max-width: 100%;
+        min-height: auto;
+        margin: 0;
+        padding: 18mm 16mm 18mm 18mm;
+        box-shadow: none;
+    }
+    .exec-content-column {
+        max-width: none;
+    }
+}
